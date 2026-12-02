@@ -92,3 +92,21 @@ figcaption{padding:.5rem .15rem 0;color:var(--muted);font-size:.71rem;letter-spa
   .hero-bio{display:table;margin-left:0}
   .project-grid article{grid-template-columns:minmax(0,78px) minmax(0,1fr)}
 }
+.book-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  padding: .35rem .7rem;
+  margin-bottom: .75rem;
+  border: 1px solid var(--rust);
+  color: var(--rust);
+  font-weight: 650;
+  text-underline-offset: .2em;
+}
+.press-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.press-links li + li { margin-top: .55rem; }
