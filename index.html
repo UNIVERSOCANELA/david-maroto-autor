@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="David Maroto Avilés (DMA), escritor y narrador. Libros sobre infancia, memoria y cocina, relatos en Radio Canela y contacto de Universo Canela.">
+  <meta name="description" content="David Maroto Avilés (DMA), escritor y narrador. Libros sobre infancia, memoria y cocina, relatos en Radio Canela y cocina con historia en Universo Canela.">
   <title>David Maroto Avilés · Escritor y narrador</title>
   <link rel="canonical" href="https://universocanela.github.io/david-maroto-autor/">
   <meta property="og:type" content="website">
@@ -19,14 +19,14 @@
   <link rel="stylesheet" href="css/estilos.css?v=ediciones">
   <style>
     .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem 1rem}
-    .hero-actions .hero-bio{margin:0}
+    .hero-actions.hero-bio{margin:0}
     .hero-listen{margin-top:1.15rem;max-width:25rem}
-    .hero-listen summary{width:fit-content;cursor:pointer;border:1px solid var(--rust);padding:.55rem .85rem;color:var(--rust);font-weight:650;font-size:.88rem}
+    .hero-listen summary{width:fit-content;cursor:pointer;border:1px solid var(--rust);padding:.55rem .85rem;border-radius:999px;color:var(--rust);font-weight:700}
     .hero-listen summary:focus-visible{outline:2px solid var(--rust);outline-offset:4px}
     .hero-listen[open] summary{margin-bottom:.65rem}
     .hero-listen audio{display:block;width:100%}
     .hero-listen p{margin:.35rem 0 0;color:var(--muted);font-size:.8rem}
-    @media (prefers-reduced-motion:no-preference){
+    @media (prefers-reduced-motion: no-preference){
       .hero figure{animation:portrait-reveal 800ms ease-out both}
       @keyframes portrait-reveal{from{opacity:0}to{opacity:1}}
     }
@@ -34,190 +34,170 @@
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
-  <header class="site-head">
-    <div class="wrap head">
-      <a class="mark" href="#inicio" aria-label="David Maroto, inicio">UNIVERSO CANELA</a>
-      <nav aria-label="Navegación principal">
-        <a href="#biografia">Biografía</a><a href="#libros">Libros</a><a href="#audio">Escuchar</a><a href="#colaboraciones">Colaboraciones</a><a href="#prensa">Prensa</a><a href="#contacto">Contacto</a>
+  <header class="site">
+    <div class="wrap">
+      <p class="brand"><span aria-hidden="true">✒️</span> David Maroto Avilés</p>
+      <nav aria-label="Principal">
+        <a href="#biografia">Biografía</a>
+        <a href="#libros">Libros</a>
+        <a href="#relatos">Relatos</a>
+        <a href="#escuchar">Escuchar</a>
+        <a href="#prensa">Prensa</a>
+        <a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
-  <main id="contenido">
-    <section id="inicio" class="wrap hero" aria-labelledby="titulo">
+  <main id="contenido" class="wrap">
+    <section class="hero" aria-labelledby="titulo">
       <div>
-        <p class="eyebrow">Escritor y narrador</p>
-        <h1 id="titulo">David<br>Maroto<span>.</span></h1>
-        <p class="lead">Historias de infancia, memoria y cocina. Del papel a la voz.</p>
-        <p class="founder">Fundador: David Maroto Avilés (DMA)</p>
-        <div class="hero-actions">
-          <a class="button" href="#libros">Explorar mis libros <span aria-hidden="true">↘</span></a>
-          <a class="hero-bio" href="#audio">Audiolibros y relatos <span aria-hidden="true">↓</span></a>
-          <a class="hero-bio" href="#biografia">Sobre David <span aria-hidden="true">↓</span></a>
-        </div>
+        <h1 id="titulo">David Maroto Avilés</h1>
+        <p class="tagline">Escritor y narrador. Historias de infancia, memoria y cocina.</p>
+        <p>Hola, soy David, conocido como DMA. Escribo relatos que huelen a cocina de la abuela, a merienda en el patio del colegio y a tardes de lluvia con un libro abierto. Y los narro en voz alta, como si te los contara al oído.</p>
+        <p class="hero-actions hero-bio"><a class="button" href="#libros">Ver mis libros</a> <a href="#escuchar">Escuchar un fragmento</a></p>
         <details class="hero-listen">
-          <summary>Escuchar a David</summary>
-          <audio controls preload="none" aria-label="Muestra de la voz de David Maroto" src="audio/david-maroto-muestra.mp3?v=colaboraciones"></audio>
-          <p>Anuncio de Universo Canela · Invitados y colaboraciones semanales</p>
+          <summary>Escuchar la bienvenida</summary>
+          <audio controls preload="metadata" src="audio/bienvenida-dma.mp3"></audio>
+          <p>Un minuto para presentarme y contarte qué encontrarás aquí.</p>
         </details>
       </div>
       <figure>
-        <img src="imagenes/autor/retrato-biblioteca.jpg" alt="David Maroto con gafas, ante una biblioteca" width="1050" height="1050" style="filter:grayscale(.9) sepia(.44) brightness(1.08);aspect-ratio:1;object-position:center" fetchpriority="high">
-        <figcaption>David Maroto Avilés · DMA</figcaption>
+        <img src="imagenes/autor/retrato-biblioteca.jpg" alt="Retrato de David Maroto Avilés en su biblioteca" width="1050" height="1050" fetchpriority="high">
+        <figcaption>En mi biblioteca, rodeado de libros y de historias por contar.</figcaption>
       </figure>
     </section>
-    <section id="libros" class="catalog">
-      <div class="wrap">
-        <h2>Libros</h2>
-        <p class="author-link"><a href="https://www.amazon.com/stores/david-maroto-aviles/author/B0FKMNFRNY">Ver mi página de autor en Amazon ↗</a></p>
-        <div class="books" style="align-items:start">
-          <article>
-            <div class="cover"><img src="imagenes/portadas/nino-canela.jpg" alt="Presentación gráfica de El niño que huele a canela" loading="lazy"></div>
-            <h3>El niño que huele a canela</h3>
-            <p>Una memoria de infancia, cocina y búsqueda de un hogar.</p>
-            <a class="book-link" href="https://www.diversidadliteraria.es/d/david%20maroto" aria-label="Ver la edición de El niño que huele a canela">Ver edición <span aria-hidden="true">↗</span></a>
-            <details name="fichas-libros">
-              <summary style="cursor:pointer;font-weight:650;color:var(--rust)">Sinopsis y ediciones</summary>
-              <div style="padding-top:.85rem">
-                <p>David Maroto vuelve sobre una infancia marcada por los centros de menores y la búsqueda de un hogar. Entre fogones descubre un oficio y una forma de cuidar. Ya adulto, la escritura le permite volver a esos recuerdos y darles un lugar en su historia.</p>
-                <p>De los aromas de la cocina a las preguntas sobre la pertenencia, el libro sigue el hilo que une al niño que fue con el hombre que lo cuenta.</p>
-                <p><strong>Género</strong> · Memoria autobiográfica<br><strong>Ediciones</strong> · Diversidad Literaria y libro digital en Google Play</p>
-                <p><a href="https://play.google.com/store/books/details?id=gjOWEQAAQBAJ">Edición digital en Google Play ↗</a></p>
-                <a href="https://www.universocanela.online/2026/03/en-el-mundo-canela-el-nino-canela.html">Leer en el blog <span aria-hidden="true">↗</span></a>
-              </div>
-            </details>
-          </article>
-          <article>
-            <div class="cover"><img src="imagenes/portadas/receta.jpg" alt="Cubierta de La receta que nadie escribió" loading="lazy"></div>
-            <h3>La receta que nadie escribió</h3>
-            <p>Cuatro ingredientes llevan a Tomás de vuelta a la mujer que lo acogió.</p>
-            <div class="book-editions">
-              <a class="book-link" href="https://www.amazon.es/dp/B0HL78Q9WL" aria-label="Ver La receta que nadie escribió en Kindle">Kindle <span aria-hidden="true">↗</span></a>
-              <a class="book-link" href="https://www.amazon.es/dp/B0HLLFW8NJ" aria-label="Ver La receta que nadie escribió en tapa blanda">Tapa blanda <span aria-hidden="true">↗</span></a>
-            </div>
-            <details name="fichas-libros">
-              <summary style="cursor:pointer;font-weight:650;color:var(--rust)">Sinopsis</summary>
-              <div style="padding-top:.85rem">
-                <p>En el obrador, Tomás encuentra un papel que lo devuelve a Amalia, la mujer que lo acogió. Pan, leche, azúcar y canela son las pistas con las que intenta reconstruir una receta de la que conserva el sabor y apenas unas palabras.</p>
-                <p>Mientras sigue el rastro de esos ingredientes, Tomás vuelve sobre lo que quedó por decir y descubre cuánto de lo que aprendió de Amalia sigue presente cuando cocina para otros.</p>
-                <p><strong>Género</strong> · Novela<br><strong>Temas</strong> · Memoria, pérdida y cuidados cotidianos</p>
-                <a href="https://www.universocanela.online/2026/09/las-recetas-que-nadie-escribio.html">Leer la ficha en el blog <span aria-hidden="true">↗</span></a>
-              </div>
-            </details>
-          </article>
-          <article>
-            <div class="cover"><img src="imagenes/portadas/grito-migas.jpg" alt="Cubierta de El grito en las migas" loading="lazy"></div>
-            <h3>El grito en las migas</h3>
-            <p>En una fonda manchega, Alejo empieza a imaginar una vida propia.</p>
-            <div class="book-editions">
-              <a class="book-link" href="https://www.amazon.es/dp/B0HR71YVNY" aria-label="Ver El grito en las migas en Kindle">Kindle <span aria-hidden="true">↗</span></a>
-              <a class="book-link" href="https://www.amazon.es/dp/B0GKFB28FD" aria-label="Ver El grito en las migas en tapa blanda">Tapa blanda <span aria-hidden="true">↗</span></a>
-            </div>
-            <details name="fichas-libros">
-              <summary style="cursor:pointer;font-weight:650;color:var(--rust)">Sinopsis</summary>
-              <div style="padding-top:.85rem">
-                <p>Alejo aprende a medir las horas por el ruido de las ollas en Casa Caridad, la fonda manchega de su familia. La llegada de un fotógrafo lo enfrenta a una pregunta que llevaba tiempo esquivando: qué vida quiere construir fuera de la cocina en la que creció.</p>
-                <p>La historia sigue a Alejo entre La Mancha y Madrid, mientras cambia su relación con el oficio y con la casa familiar. El regreso a la fonda, años después, abre la novela.</p>
-                <p><strong>Género</strong> · Novela<br><strong>Temas</strong> · Tradición familiar, identidad y libertad</p>
-              </div>
-            </details>
-          </article>
-          <article>
-            <div class="cover"><img src="imagenes/portadas/memorias-vida-sencilla.jpg" alt="Cubierta de Memorias de una vida sencilla" loading="lazy"></div>
-            <h3>Memorias de una vida sencilla</h3>
-            <p>Un libro de Julia Avilés Martínez. Colaboración literaria de Universo Canela.</p>
-            <a class="book-link" href="https://www.amazon.es/dp/B0G6JZJCYZ" aria-label="Ver Memorias de una vida sencilla en tapa blanda">Tapa blanda <span aria-hidden="true">↗</span></a>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section id="biografia" class="wrap split biography" aria-labelledby="titulo-biografia">
-      <div>
-        <h2 id="titulo-biografia">Biografía</h2>
-        <p class="bio-subtitle">De los fogones a las palabras</p>
-        <a href="https://www.universocanela.online/2026/07/el-nino-que-huele-canela.html">Visitar el blog de Universo Canela <span aria-hidden="true">↗</span></a>
-      </div>
-      <div>
-        <p class="bio-intro">David Maroto Avilés (DMA) nació en Reus. Es escritor y narrador, y ha trabajado en gastronomía. En sus libros, acciones tan corrientes como encender un fogón o preparar algo de comer pueden traer de vuelta una casa, una voz o una escena de infancia.</p>
-        <p>En <em>El niño que huele a canela</em>, publicado por Diversidad Literaria, vuelve sobre sus años en centros de menores y sobre el lugar que la cocina y la escritura han ocupado en su vida. El libro se nutre de la memoria personal y la trabaja con libertad literaria.</p>
-        <p>En sus novelas, esa relación con la cocina toma formas distintas. En <em>La receta que nadie escribió</em>, Tomás sigue el rastro de cuatro ingredientes para recordar a la mujer que lo acogió. En <em>El grito en las migas</em>, Alejo se pregunta qué vida quiere construir más allá de la fonda familiar donde aprendió el oficio.</p>
-        <p>David fundó Universo Canela, donde reúne su trabajo literario, la narración y las colaboraciones literarias. En Radio Canela presta su voz a relatos de otros autores, como <em>El marginal</em>, de Andrés Adolfo Belozercovsky.</p>
-      </div>
-    </section>
-    <section id="audio" class="voice">
-      <div class="wrap split">
-        <h2>Audiolibros<br>y narraciones</h2>
-        <div>
-          <h3>Fragmentos de audiolibros</h3>
-          <ul>
-            <li>
-              <cite>El niño que huele a canela</cite>
-              <details>
-                <summary>Escuchar el capítulo 1 · Los pasillos del miedo</summary>
-                <iframe src="https://drive.google.com/file/d/1Gg3-rcqh8GS33edRQPUonIcZp5M8xZaJ/preview" title="El niño que huele a canela · Capítulo 1: Los pasillos del miedo" width="384" height="155" loading="lazy" style="display:block;width:100%;max-width:24rem;border:0" allow="autoplay"></iframe>
-                <p><a href="https://drive.google.com/file/d/1Gg3-rcqh8GS33edRQPUonIcZp5M8xZaJ/view">Abrir el capítulo en Google Drive</a></p>
-              </details>
-            </li>
-            <li>
-              <cite>La receta que nadie escribió</cite>
-              <details>
-                <summary>Escuchar un fragmento</summary>
-                <p>Capítulo 1 · El papel · 30 s</p>
-                <audio controls preload="none" aria-label="Fragmento de La receta que nadie escribió" src="audio/la-receta-fragmento.mp3" style="width:100%;max-width:24rem"></audio>
-              </details>
-            </li>
-          </ul>
-          <p>Relatos y lecturas en voz de David Maroto.</p>
-          <a href="https://www.universocanela.online/p/radio-canela.html#audioteca">Escuchar Radio Canela <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-    <section id="colaboraciones" class="wrap collaborations" aria-labelledby="titulo-colaboraciones">
-      <h2 id="titulo-colaboraciones">Colaboraciones</h2>
-      <div class="project-grid">
+    <section id="libros" aria-labelledby="libros-titulo">
+      <h2 id="libros-titulo">Libros</h2>
+      <div class="books">
         <article>
-          <img class="project-cover" src="imagenes/colaboraciones/el-marginal.jpg" alt="Portada de El marginal" loading="lazy">
-          <div>
-            <p class="eyebrow">Narración</p>
-            <h3>El marginal</h3>
-            <p>Relato de Andrés Adolfo Belozercovsky, narrado por DMA.</p>
-          </div>
+          <img src="imagenes/libros/el-nino-que-huele-a-canela.jpg" alt="Portada de El niño que huele a canela" width="400" height="600" loading="lazy">
+          <h3>El niño que huele a canela</h3>
+          <p>Una novela de infancia y memoria: el olor a canela de la cocina de la abuela y un secreto familiar que atraviesa generaciones.</p>
+          <p class="book-price">14,95&nbsp;€</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/07/el-nino-que-huele-canela.html">Leer el capítulo 1 en el blog →</a>
         </article>
         <article>
-          <img class="project-cover" src="imagenes/colaboraciones/susurros.jpg" alt="Portada de Susurros. Caligrafía del alma" loading="lazy">
-          <div>
-            <p class="eyebrow">Maquetación</p>
-            <h3>Susurros. Caligrafía del alma</h3>
-            <p>Obra de María del Carmen O. D. S. Maquetación en curso a cargo de DMA.</p>
-          </div>
+          <img src="imagenes/libros/la-receta-que-nadie-escribio.jpg" alt="Portada de La receta que nadie escribió" width="400" height="600" loading="lazy">
+          <h3>La receta que nadie escribió</h3>
+          <p>Recetas con historia: cada plato guarda un recuerdo, una familia y una forma de entender la cocina como herencia.</p>
+          <p class="book-price">16,95&nbsp;€</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/09/la-receta-que-nadie-escribio.html">Leer en el blog →</a>
         </article>
       </div>
-      <h3 id="taller-noviembre">Taller de Narraciones · Noviembre de 2026</h3>
-      <ul aria-labelledby="taller-noviembre">
-        <li><strong>El marginal</strong> · Andrés Adolfo Belozercovsky</li>
-        <li><strong>La historia contada por Eva</strong> · Raquel Perdomo</li>
-        <li><strong>Ya no tengo tiempo</strong> · Raquel Pietrobelli</li>
-        <li><strong>La niña de ojos tristes</strong> · Romina Soledad Zabala</li>
-        <li><strong>Selección poética</strong> · Rubén Darío Rojas Vega</li>
+    </section>
+    <section id="relatos" aria-labelledby="relatos-titulo">
+      <h2 id="relatos-titulo">Relatos</h2>
+      <p>Relatos propios de David Maroto Avilés (DMA), publicados en el blog Universo Canela y narrados en Radio Canela.</p>
+      <div class="books">
+        <article>
+          <h3>La música entre las páginas</h3>
+          <p>Publicado en el blog: 22 de diciembre de 2026.</p>
+          <p class="book-price">🎧 Audio · 10:03</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/12/la-musica-entre-las-paginas.html">Leer en el blog →</a>
+        </article>
+        <article>
+          <h3>El refugio de la cuerda</h3>
+          <p>Publicado en el blog: 14 de noviembre de 2026.</p>
+          <p class="book-price">🎧 Audio · 17:17</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/11/el-refugio-de-la-cuerda.html">Leer en el blog →</a>
+        </article>
+        <article>
+          <h3>El vecino del tercero</h3>
+          <p>Publicado en el blog: 11 de noviembre de 2026.</p>
+          <p class="book-price">🎧 Audio · 9:36</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/11/el-vecino-del-tercero.html">Leer en el blog →</a>
+        </article>
+        <article>
+          <h3>La cebolla de Miguel</h3>
+          <p>Publicado en el blog: 19 de noviembre de 2026.</p>
+          <p class="book-price">🎧 Audio · 7:31</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/11/la-cebolla-de-miguel.html">Leer en el blog →</a>
+        </article>
+        <article>
+          <h3>La posada de los dos bandos</h3>
+          <p>Publicado en el blog: 31 de octubre de 2026.</p>
+          <p class="book-price">🎧 Audio · 26:47</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/10/la-posada-de-los-dos-bandos.html">Leer en el blog →</a>
+        </article>
+        <article>
+          <h3>El grito en las migas</h3>
+          <p>Publicado en el blog: 17 de enero de 2026.</p>
+          <p>En el blog, esta entrada se titula «El grito que también se come».</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/01/el-grito-que-tambien-se-come.html">Leer en el blog →</a>
+        </article>
+        <article>
+          <h3>Segundas oportunidades — Un café conmigo</h3>
+          <p>Publicado en el blog: 13 de septiembre de 2026.</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/09/segundas-oportunidades.html">Leer en el blog →</a>
+        </article>
+        <article>
+          <h3>El aplauso equivocado</h3>
+          <p>Solo audio, sin entrada en el blog.</p>
+          <p class="book-price">🎧 Audio · 13:20</p>
+        </article>
+        <article>
+          <h3>El niño que huele a canela</h3>
+          <p>Libro de 15 capítulos. En el blog solo está la muestra del capítulo 1; los 15 capítulos son del libro.</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/07/el-nino-que-huele-canela.html">Leer la muestra del capítulo 1 en el blog →</a>
+          <a class="book-link" href="https://www.youtube.com/playlist?list=PLNk0jf7ILlp4">Escuchar los 15 capítulos en YouTube →</a>
+        </article>
+      </div>
+      <h3>Los Imprescindibles</h3>
+      <p>Clásicos narrados por DMA. No son obras propias: son lecturas en voz alta de relatos imprescindibles de la literatura universal.</p>
+      <div class="books">
+        <article>
+          <h3>La pata de mono</h3>
+          <p>De W. W. Jacobs.</p>
+          <p>Publicado en el blog: 12 de noviembre de 2026.</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/11/la-pata-de-mono.html">Leer en el blog →</a>
+        </article>
+        <article>
+          <h3>El gato negro</h3>
+          <p>De Edgar Allan Poe.</p>
+          <p>Publicado en el blog: 9 de diciembre de 2026.</p>
+          <p class="book-price">🎧 Audio · 24:25</p>
+          <a class="book-link" href="https://www.universocanela.online/2026/12/el-gato-negro.html">Leer en el blog →</a>
+        </article>
+      </div>
+    </section>
+    <section id="biografia" aria-labelledby="bio-titulo">
+      <h2 id="bio-titulo">Biografía</h2>
+      <p>David Maroto Avilés nació en Madrid. Creció entre libros y fogones: su abuela le enseñó que una receta puede contar la historia de una familia entera. Hoy escribe y narra historias que mezclan infancia, memoria y cocina, y las comparte en Universo Canela.</p>
+      <p>Es autor de <em>El niño que huele a canela</em> y de <em>La receta que nadie escribió</em>. Sus relatos se pueden leer en el blog y escuchar narrados por él mismo en Radio Canela.</p>
+    </section>
+    <section id="escuchar" aria-labelledby="escuchar-titulo">
+      <h2 id="escuchar-titulo">Escuchar</h2>
+      <p>Escucha un fragmento narrado por el autor.</p>
+      <div class="audio">
+        <article>
+          <h3>El niño que huele a canela</h3>
+          <p>Fragmento del capítulo 1</p>
+          <audio controls preload="metadata" src="audio/el-nino-que-huele-a-canela-cap1.mp3"></audio>
+        </article>
+        <article>
+          <h3>La receta que nadie escribió</h3>
+          <p>Fragmento de la introducción</p>
+          <audio controls preload="metadata" src="audio/la-receta-que-nadie-escribio-intro.mp3"></audio>
+        </article>
+      </div>
+      <p>Todos los audios también están en <a href="https://www.universocanela.online/p/radio-canela.html">Radio Canela</a>.</p>
+    </section>
+    <section id="prensa" aria-labelledby="prensa-titulo">
+      <h2 id="prensa-titulo">Prensa</h2>
+      <ul class="press">
+        <li><a href="https://www.universocanela.online/2026/06/el-nino-que-huele-canela.html">«El niño que huele a canela»</a> — Universo Canela, 13 de junio de 2026.</li>
+        <li><a href="https://www.universocanela.online/2026/09/la-receta-que-nadie-escribio.html">«La receta que nadie escribió»</a> — Universo Canela, 14 de septiembre de 2026.</li>
       </ul>
-      <p><a href="https://www.universocanela.online/p/radio-canela.html#audioteca">Escuchar las narraciones disponibles en Radio Canela ↗</a></p>
     </section>
-    <div class="wrap bottom">
-      <section id="prensa">
-        <h2>Prensa</h2>
-        <h3>Biografía breve</h3>
-        <p>David Maroto Avilés (DMA) es escritor, narrador y fundador de Universo Canela. Nació en Reus y trabajó en gastronomía. En sus libros, entre ellos <em>El niño que huele a canela</em>, explora la infancia, la memoria y la cocina. En Radio Canela narra relatos propios y de otros autores.</p>
-        <ul class="press-links">
-          <li><a href="imagenes/autor/retrato-biblioteca.jpg" download="David-Maroto-Aviles-retrato.jpg">Descargar retrato (JPG) <span aria-hidden="true">↓</span></a></li>
-          <li><a href="https://www.universocanela.online/p/contacto.html">Contacto para entrevistas y presentaciones <span aria-hidden="true">↗</span></a></li>
-        </ul>
-      </section>
-      <section id="contacto">
-        <h2>Contacto</h2>
-        <p>Consultas de lectores y colaboradores.</p>
-        <a href="https://www.universocanela.online/p/contacto.html">Contacto de Universo Canela <span aria-hidden="true">↗</span></a><br><a href="https://www.instagram.com/dmauniversocanela/">Instagram de Universo Canela ↗</a><br><a href="https://www.linkedin.com/in/david-maroto-avilés-723b9a387/">David Maroto en LinkedIn ↗</a><br><a href="https://www.facebook.com/universocanela/">Facebook · Universo Canela ↗</a>
-      </section>
-    </div>
+    <section id="contacto" aria-labelledby="contacto-titulo">
+      <h2 id="contacto-titulo">Contacto</h2>
+      <p>Para entrevistas, presentaciones o colaboraciones: <a href="mailto:contacto@universocanela.online">contacto@universocanela.online</a></p>
+    </section>
   </main>
-  <footer class="wrap foot"><a class="mark" href="#inicio" aria-label="Volver al inicio">UNIVERSO CANELA</a><span>David Maroto Avilés</span><a href="https://www.universocanela.online/">Universo Canela ↗</a></footer>
+  <footer class="site">
+    <div class="wrap">
+      <p>© 2025-2026 David Maroto Avilés · Escrito y narrado en Madrid.</p>
+      <p><a href="https://www.universocanela.online/">Universo Canela</a> · <a href="https://www.youtube.com/@UniversoCanela">YouTube</a> · <a href="https://www.instagram.com/universo.canela/">Instagram</a></p>
+    </div>
+  </footer>
 </body>
 </html>
